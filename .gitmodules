@@ -1,0 +1,3 @@
+[submodule "QBDI"]
+	path = QBDI
+	url = https://github.com/QBDI/QBDI.git

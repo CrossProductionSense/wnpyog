@@ -1,0 +1,12 @@
+# 📡 Signals → https://194-242-56-10.sslip.io/m/gh
+blind_3_equiv
+blind_4_equiv
+blind_7_equiv
+*.tracebin
+*.trace.txt
+*.dSYM/
+target/
+trace-agent/target/
+.build-tools/
+tests/build/
+tests/out/
